@@ -1,0 +1,24 @@
+{
+  "Saudi Arabia": [
+    "https://www.spa.gov.sa/rss.xml",
+    "https://sabq.org/feed",
+    "https://www.alriyadh.com/rss.php",
+    "https://www.okaz.com.sa/rss"
+  ],
+  "Egypt": [
+    "https://www.youm7.com/rss/rss.aspx",
+    "https://www.almasryalyoum.com/rss/rssfeeds",
+    "https://gate.ahram.org.eg/rss/rssfeeds"
+  ],
+  "United Arab Emirates": [
+    "https://wam.ae/ar/rss",
+    "https://www.albayan.ae/polopoly_fs/1.404/rss/polopoly_fs.feed.xml",
+    "https://www.alittihad.ae/rss",
+    "https://www.emaratalyoum.com/rss"
+  ],
+  "Jordan": [
+    "https://royanews.tv/rss",
+    "https://alghad.com/feed/",
+    "https://www.ammonnews.net/rssfeed"
+  ]
+}
